@@ -24,20 +24,3 @@
     </td>
   </tr>
 </table>
-
-<br>
-
-<!-- Completely Redesigned Tech Stack Icons -->
-<h2 align="center">⚡ Arsenal & Technologies</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,nodejs,dotnet,cpp" alt="Java, JavaScript, Node.js, .NET and C++" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,sqlite,github" alt="Firebase, MySQL, SQLite and GitHub" />
-</p>
-
-<br>
-
-<div align="center">
-  <img src="assets/rasol-pixel-art.svg" alt="RASOL in green pixel art" width="750" />
-  <p><sub>Decorative pixel art, not contribution history.</sub></p>
-</div>
