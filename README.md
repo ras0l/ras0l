@@ -36,3 +36,8 @@
 </p>
 
 <br>
+
+<div align="center">
+  <img src="assets/rasol-pixel-art.svg" alt="RASOL in green pixel art" width="750" />
+  <p><sub>Decorative pixel art, not contribution history.</sub></p>
+</div>
